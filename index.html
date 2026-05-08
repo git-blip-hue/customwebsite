@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Your Custom Website</title>
+  <meta name="description" content="A clean, responsive custom website built with HTML, CSS, and JS." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#">MyBrand</a>
+      <nav class="nav" aria-label="Main navigation">
+        <button id="menu-toggle" class="menu-toggle" aria-expanded="false" aria-controls="nav-list">Menu</button>
+        <ul id="nav-list" class="nav-list" hidden>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><button id="theme-toggle" class="theme-toggle" aria-pressed="false">Dark</button></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home" role="region" aria-labelledby="hero-heading">
+      <div class="container hero-inner">
+        <h1 id="hero-heading">Beautiful, Fast, and Responsive</h1>
+        <p class="lead">A small starter website crafted with accessibility and performance in mind.</p>
+        <p class="cta-row">
+          <a class="btn primary" href="#contact">Get in touch</a>
+          <a class="btn ghost" href="#features">See features</a>
+        </p>
+      </div>
+    </section>
+
+    <section id="features" class="container features" aria-labelledby="features-heading">
+      <h2 id="features-heading">Features</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Responsive</h3>
+          <p>Looks great on phones, tablets, and desktops with a fluid layout.</p>
+        </article>
+        <article class="card">
+          <h3>Accessible</h3>
+          <p>Keyboard-friendly navigation, visible focus states, and semantic markup.</p>
+        </article>
+        <article class="card">
+          <h3>Fast</h3>
+          <p>Minimal dependencies, small CSS, and lightweight JavaScript for snappy UX.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="container about" aria-labelledby="about-heading">
+      <h2 id="about-heading">About This Site</h2>
+      <p>This template is ready to be customized — update colors, fonts, and content to match your brand. Below is a small demo contact form that uses client-side validation.</p>
+    </section>
+
+    <section id="contact" class="container contact" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Contact</h2>
+      <form id="contact-form" class="form" novalidate>
+        <div class="form-row">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" required minlength="2" />
+        </div>
+        <div class="form-row">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required />
+        </div>
+        <div class="form-row">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+        </div>
+        <div class="form-actions">
+          <button class="btn primary" type="submit">Send message</button>
+          <button class="btn ghost" type="reset">Reset</button>
+        </div>
+        <p id="form-status" class="form-status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> MyBrand — Built with care.</p>
+      <p class="small">Made for <strong>git-blip-hue/customwebsite</strong></p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
